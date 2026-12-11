@@ -23,6 +23,7 @@ export type Project = {
   lien_git: string | null
   lien_autre: string | null
   confidentiel?: boolean
+  masque?: boolean
 }
 
 export type LocalizedProject = {
@@ -40,11 +41,12 @@ export type LocalizedProject = {
   lien_git: string | null
   lien_autre: string | null
   confidentiel?: boolean
+  masque?: boolean
 }
 
 import projectsData from './projects.json'
 
-export const projects: Project[] = projectsData as Project[]
+export const projects: Project[] = (projectsData as Project[]).filter((p) => !p.masque)
 
 export function localizeProject(p: Project, lang: Lang): LocalizedProject {
   return {

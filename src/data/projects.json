@@ -208,7 +208,8 @@
     "deploiement": "Orchestration Docker Compose, pipeline CI GitHub Actions (tests, lint, build, e2e smoke). Roadmap : PostgreSQL, Kubernetes, ML prédictif.",
     "deploiement_en": "Docker Compose orchestration, GitHub Actions CI pipeline (tests, lint, build, e2e smoke). Roadmap: PostgreSQL, Kubernetes, predictive ML.",
     "lien_git": null,
-    "lien_autre": "https://industrial-managment-frontend.vercel.app"
+    "lien_autre": "https://industrial-managment-frontend.vercel.app",
+    "masque": true
   },
   {
     "titre_du_projet": "CRM — Gestion clients, leads et deals",
@@ -311,7 +312,8 @@
     "deploiement": "Déployé sur Vercel (frontend). Backend NestJS 11, architecture hexagonale, tests Vitest.",
     "deploiement_en": "Deployed on Vercel (frontend). NestJS 11 backend, hexagonal architecture, Vitest testing.",
     "lien_git": null,
-    "lien_autre": "https://opportunity-match.vercel.app"
+    "lien_autre": "https://opportunity-match.vercel.app",
+    "masque": true
   },
   {
     "titre_du_projet": "WeatherNow — Application météo en temps réel",
@@ -393,8 +395,8 @@
     ],
     "approche_technique": "Application React 19 + TypeScript avec Vite. Styling avec Tailwind CSS v4. Architecture en composants réutilisables organisés par section. Données des projets séparées du code (projects.json) pour permettre l'ajout ou la modification sans toucher au code. ESLint avec typescript-eslint pour la qualité du code.",
     "approche_technique_en": "React 19 + TypeScript application with Vite. Styling with Tailwind CSS v4. Architecture of reusable components organized by section. Project data separated from the code (projects.json) to allow adding or modifying without touching the code. ESLint with typescript-eslint for code quality.",
-    "resultat": "Site portfolio professionnel, rapide et maintenable, présentant un positionnement Full-Stack et DevOps avec une expérience utilisateur soignée.",
-    "resultat_en": "Professional, fast and maintainable portfolio website, showcasing a Full-Stack and DevOps positioning with a polished user experience.",
+    "resultat": "Site portfolio professionnel, rapide et maintenable, présentant un positionnement Full-Stack avec une expérience utilisateur soignée.",
+    "resultat_en": "Professional, fast and maintainable portfolio website, showcasing a Full-Stack positioning with a polished user experience.",
     "deploiement": "Déployé sur Vercel. Build Vite + TypeScript, ESLint, i18n FR/EN.",
     "deploiement_en": "Deployed on Vercel. Vite + TypeScript build, ESLint, FR/EN i18n.",
     "lien_git": null,

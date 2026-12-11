@@ -22,4 +22,5 @@ export type ProjectFromJson = {
   lien_git: string | null
   lien_autre: string | null
   confidentiel?: boolean
+  masque?: boolean
 }

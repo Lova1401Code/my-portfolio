@@ -112,8 +112,8 @@ export type Content = {
 const author: Author = {
   brandTitle: 'Lova Ramiharisoa',
   logoInitial: 'LR',
-  displayName: 'Full-Stack Developer',
-  tagline: 'Full-Stack Developer | DevOps · AI Integration',
+  displayName: 'Full Stack Developer',
+  tagline: 'Full Stack Developer',
   whatsappHref: 'https://wa.me/261334393443',
 }
 
@@ -171,11 +171,6 @@ const techStack: TechStackItem[] = [
       'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg',
     dark: false,
   },
-  {
-    name: 'OpenAI',
-    logoUrl: 'https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/openai.svg',
-    dark: true,
-  },
 ]
 
 const socialLinks: SocialLink[] = [
@@ -213,15 +208,15 @@ export const translations: Record<Lang, Content> = {
       { href: '#contact', label: 'Contact' },
     ],
     hero: {
-      title: 'Full-Stack Developer | DevOps · AI Integration',
+      title: 'Full Stack Developer',
       subtitle:
-        "Je développe des applications web performantes avec React, Next.js, NestJS et PostgreSQL (Prisma). Curieux et rigoureux, j'intègre également Docker, CI/CD et Nginx pour automatiser et faciliter le déploiement, ainsi que les API LLM (OpenAI) pour augmenter mes applications via le prompt engineering, des assistants IA et l'automatisation de workflows.",
+        "Je développe des applications web performantes, du frontend au backend, avec React, Next.js, NestJS, PostgreSQL et Prisma. Je conçois des interfaces soignées, des API REST robustes et des bases de données bien modélisées, en privilégiant la clarté du code et la maintenabilité.",
       stats: [
         { value: '2+', label: "Années d'expérience", icon: 'briefcase' },
         { value: String(projects.length), label: 'Projets', icon: 'layers' },
         {
           value: '3',
-          label: 'Full-Stack · DevOps',
+          label: 'Full Stack Developer',
           icon: 'users',
         },
       ],
@@ -231,8 +226,6 @@ export const translations: Record<Lang, Content> = {
       paragraphs: [
         "Développeur Full-Stack spécialisé en JavaScript et TypeScript, je conçois des applications web complètes, de l'interface utilisateur jusqu'au backend, aux API et à la base de données.",
         'Je travaille principalement avec React, Next.js, NestJS, PostgreSQL et Prisma.',
-        "Je m'intéresse également aux pratiques DevOps afin de mieux maîtriser le cycle de vie complet d'une application : conteneurisation avec Docker, automatisation avec CI/CD et déploiement sur serveur avec Nginx.",
-        "J'intègre également des API LLM (OpenAI) dans mes applications : prompt engineering, assistants IA et automatisation de workflows, pour concevoir des outils métier augmentés par l'IA.",
         "J'apprécie particulièrement les projets nécessitant la conception d'applications métier, de dashboards, d'API et d'architectures frontend/backend.",
         'Disponible immédiatement pour missions freelance / sous-traitance (Full Remote), collaborations à distance et opportunités en CDI ou CDD.',
       ],
@@ -323,19 +316,19 @@ export const translations: Record<Lang, Content> = {
     techStack,
     services: [
       {
-        title: 'Applications web (React / Next.js / NestJS)',
+        title: 'Frontend (React / Next.js)',
         description:
-          "Frontend, backend, APIs REST, authentification JWT et composants réutilisables. Applications métier avec architecture frontend/backend et base de données PostgreSQL via Prisma.",
+          "Interfaces modernes et responsives, composants réutilisables, gestion d'état et intégration d'API. Applications métier soignées avec React, Next.js et Tailwind CSS.",
       },
       {
-        title: 'DevOps & déploiement',
+        title: 'Backend & API',
         description:
-          'Conteneurisation Docker, pipelines CI/CD avec GitHub Actions, déploiement Nginx, monitoring et logs. Capacité à déployer et maintenir ce que je développe.',
+          'API REST robustes avec NestJS et Node.js, authentification JWT, validation des données et logique métier. Architectures modulaires, claires et maintenables.',
       },
       {
-        title: 'Intégration IA & LLM',
+        title: 'Bases de données',
         description:
-          "Intégration d'API LLM (OpenAI), prompt engineering, assistants IA et automatisation de workflows. Des applications métier augmentées par l'IA.",
+          'Modélisation et gestion de bases de données PostgreSQL avec Prisma : schémas, migrations, requêtes optimisées et persistance fiable des données.',
       },
     ],
     collaborationHighlight: {
@@ -344,7 +337,7 @@ export const translations: Record<Lang, Content> = {
     },
     testimonial: {
       quote:
-        "Un profil qui couvre toute la chaîne : développement frontend/backend propre, déploiement Docker et CI/CD. Une capacité rare à raisonner du code jusqu'à la production.",
+        "Un profil qui couvre toute la chaîne : développement frontend/backend propre, API et bases de données bien pensées. Une vraie capacité à livrer une application complète, du code à l'usage.",
       author: 'Collaborateur projet',
       role: 'Équipe streaming',
     },
@@ -466,15 +459,15 @@ export const translations: Record<Lang, Content> = {
       { href: '#contact', label: 'Contact' },
     ],
     hero: {
-      title: 'Full-Stack Developer | DevOps · AI Integration',
+      title: 'Full Stack Developer',
       subtitle:
-        'I build high-performance web applications with React, Next.js, NestJS and PostgreSQL (Prisma). Curious and rigorous, I also integrate Docker, CI/CD and Nginx to automate and streamline deployment, as well as LLM APIs (OpenAI) to enhance my applications through prompt engineering, AI assistants and workflow automation.',
+        'I build high-performance web applications, from frontend to backend, with React, Next.js, NestJS, PostgreSQL and Prisma. I craft polished interfaces, robust REST APIs and well-modeled databases, with a strong focus on code clarity and maintainability.',
       stats: [
         { value: '2+', label: 'Years of experience', icon: 'briefcase' },
         { value: String(projects.length), label: 'Projects', icon: 'layers' },
         {
           value: '3',
-          label: 'Full-Stack · DevOps',
+          label: 'Full Stack Developer',
           icon: 'users',
         },
       ],
@@ -484,8 +477,6 @@ export const translations: Record<Lang, Content> = {
       paragraphs: [
         'Full-Stack Developer specialized in JavaScript and TypeScript, I design complete web applications, from the user interface to the backend, APIs and database.',
         'I primarily work with React, Next.js, NestJS, PostgreSQL and Prisma.',
-        'I am also interested in DevOps practices to better master the full lifecycle of an application: containerization with Docker, automation with CI/CD and server deployment with Nginx.',
-        'I also integrate LLM APIs (OpenAI) into my applications: prompt engineering, AI assistants and workflow automation, to build business tools augmented by AI.',
         'I particularly enjoy projects requiring the design of business applications, dashboards, APIs and frontend/backend architectures.',
         'Available immediately for freelance / subcontracting missions (Full Remote), remote collaborations and full-time or fixed-term opportunities.',
       ],
@@ -576,19 +567,19 @@ export const translations: Record<Lang, Content> = {
     techStack,
     services: [
       {
-        title: 'Web applications (React / Next.js / NestJS)',
+        title: 'Frontend (React / Next.js)',
         description:
-          'Frontend, backend, REST APIs, JWT authentication and reusable components. Business applications with frontend/backend architecture and PostgreSQL database via Prisma.',
+          'Modern, responsive interfaces, reusable components, state management and API integration. Polished business applications with React, Next.js and Tailwind CSS.',
       },
       {
-        title: 'DevOps & deployment',
+        title: 'Backend & API',
         description:
-          'Docker containerization, CI/CD pipelines with GitHub Actions, Nginx deployment, monitoring and logs. Ability to deploy and maintain what I develop.',
+          'Robust REST APIs with NestJS and Node.js, JWT authentication, data validation and business logic. Modular, clear and maintainable architectures.',
       },
       {
-        title: 'AI & LLM integration',
+        title: 'Databases',
         description:
-          'LLM API integration (OpenAI), prompt engineering, AI assistants and workflow automation. Business applications augmented by AI.',
+          'Modeling and management of PostgreSQL databases with Prisma: schemas, migrations, optimized queries and reliable data persistence.',
       },
     ],
     collaborationHighlight: {
@@ -597,7 +588,7 @@ export const translations: Record<Lang, Content> = {
     },
     testimonial: {
       quote:
-        'A profile that covers the entire chain: clean frontend/backend development, Docker deployment and CI/CD. A rare ability to reason from code to production.',
+        'A profile that covers the entire chain: clean frontend/backend development, well-thought-out APIs and databases. A real ability to deliver a complete application, from code to usage.',
       author: 'Project collaborator',
       role: 'Streaming team',
     },

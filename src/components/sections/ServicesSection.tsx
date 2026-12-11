@@ -43,8 +43,8 @@ export function ServicesSection() {
           />
           <p className="mt-4 text-sm text-slate-500 md:text-base">
             {lang === 'fr'
-              ? "Du front web aux APIs, bases de données et intégration IA : je couvre tout le cycle technique d'un produit digital, en privilégiant la clarté du code et la maintenabilité."
-              : 'From web frontend to APIs, databases and AI integration: I cover the entire technical cycle of a digital product, favoring code clarity and maintainability.'}
+              ? "Du front web aux APIs et bases de données : je couvre le cycle technique complet d'un produit digital, en privilégiant la clarté du code et la maintenabilité."
+              : 'From web frontend to APIs and databases: I cover the entire technical cycle of a digital product, favoring code clarity and maintainability.'}
           </p>
         </div>
 
